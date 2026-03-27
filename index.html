@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rhea Pedrajas!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="envelope-page" class="envelope-page">
+        <div class="envelope-glow"></div>
+        <div class="envelope-container">
+            <div class="envelope" id="envelope">
+                <div class="envelope-back"></div>
+                <div class="envelope-front">
+                    <div class="envelope-heart">💌</div>
+                    <p class="envelope-text">Tap to open</p>
+                </div>
+                <div class="envelope-flap" id="envelope-flap"></div>
+            </div>
+        </div>
+        <div class="tap-hint">
+            <span>✨</span>
+            <span>✨</span>
+            <span>✨</span>
+        </div>
+    </div>
+
+    <div id="birthday-page" class="birthday-page">
+        <div id="confetti-container"></div>
+        <div id="balloons-container"></div>
+
+        <button id="music-toggle" class="music-btn">
+            <span class="music-icon">🎵</span>
+            <span class="music-text">Play Music</span>
+        </button>
+        <audio id="birthday-music" loop>
+            <source src="Happy Birthday (lofi).mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="main-container">
+            <div class="left-side">
+                <section class="hero">
+                    <div class="hero-content">
+                        <div class="balloon-decoration">🎈 🎂 🎈</div>
+                        <h1 class="birthday-title">
+                            <span class="title-word">Happy</span>
+                            <span class="title-word">Birthday</span>
+                            <span class="title-word accent">Rhea!</span>
+                        </h1>
+                        <p class="subtitle">March 28, 2026</p>
+                        <div class="sparkles">
+                            <span>✨</span><span>✨</span><span>✨</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="wishes-section">
+                    <h2 class="section-title">A Message For You</h2>
+                    <div class="wishes-card">
+                        <p class="editable-wishes" contenteditable="true">
+                            I know you are tired, but be strong and brave. God is always with you (Joshua 1:9). Do not give up.
+
+                            Someday, we will travel. We will go to Japan, Edinburgh, Switzerland, and more countries in Europe. We will also visit other beautiful places around the world. Step by step, we will reach our dreams.
+
+                            Keep going. Stay strong. Better days are coming.
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-side">
+                <h2 class="section-title">Photo Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-index="0"><img src="1.jpg" alt="Photo 1"></div>
+                    <div class="gallery-item" data-index="1"><img src="3.jpg" alt="Photo 3"></div>
+                    <div class="gallery-item" data-index="2"><img src="4.jpg" alt="Photo 4"></div>
+                    <div class="gallery-item" data-index="3"><img src="5.jpg" alt="Photo 5"></div>
+                    <div class="gallery-item" data-index="4"><img src="6.jpg" alt="Photo 6"></div>
+                    <div class="gallery-item" data-index="5"><img src="7.jpg" alt="Photo 7"></div>
+                    <div class="gallery-item" data-index="6"><img src="8.jpg" alt="Photo 8"></div>
+                    <div class="gallery-item" data-index="7"><img src="9.jpg" alt="Photo 9"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <button class="lightbox-nav prev">❮</button>
+            <img class="lightbox-content" id="lightbox-img">
+            <button class="lightbox-nav next">❯</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
